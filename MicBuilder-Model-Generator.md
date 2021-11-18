@@ -13,7 +13,7 @@ MicBuilder Video Tutorial
 This is a tool to help create a Model file for the ***VoiceNET library***
 ## Guide
 ### Step 1 - Settings
-- Open ***MicBuilder*** Software
+- Open ***MicBuilder*** Software => [MicBuilder Download](https://github.com/nhannt201/VoiceNET.Library/tree/main/VoiceNET.Lib.MicBuilder)
 - Click ***"Settings"*** to select your dataset folder, create a new one if you don't have one.
 
 Ambient noise reduction setting
@@ -25,7 +25,7 @@ Click ***"Save & Close"***
 
 ### Step 2 - Monitor
 - Click ***"Monitor"***
-- Enter Label Name: Label names must be Latin alphabet characters, written  consecutively without spaces or special characters, and  have a maximum length of 255 characters.  Example: turnoffthecomputer, call119, closethewindows.
+- Enter Label Name: Label names must be Latin alphabet characters, written consecutively without spaces or special characters, and have a maximum length of 255 characters.  Example: turnoffthecomputer, call119, closethewindows.
 
 ***Nota bene:*** In order to create a diverse dataset and reduce the rate of misidentification, you should say it 10 times at each microphone volume level from 10% or 20% to 90%. On the MicBuilder interface, adjust the Microphone Volume.
 
